@@ -1,6 +1,6 @@
 Why did I build this extension ?
 
-I'm just an ordinary coder with a standard nine-to-five developer job. Not an MVP, or any special qualifications.
+I'm just an ordinary coder with a standard nine-to-five developer job. I'm not an MVP, a Google developer expert, or have any special qualifications.
 
 The I.T. industry has served me well all my life, and given me a reliable well rewarded career, and I wanted to give something back.
 
