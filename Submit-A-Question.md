@@ -1,6 +1,19 @@
-You can submit a question in one of two ways:
+#### Questions can be submitted in one of two ways
 
-Create a [Pull Request](https://github.com/GregTrevellick/Quiz.Launcher/pulls)
+1. Create a [Pull Request](https://github.com/GregTrevellick/Quiz.Launcher/pulls)
 
-Raise an [issue](https://github.com/GregTrevellick/Quiz.Launcher/issues)
+This requires lightweight knowledge of the code base, but is an excellent way to experiment with [Git](https://git-scm.com/), [GitHub](https://github.com) and [Pull Requests](https://www.atlassian.com/git/tutorials/making-a-pull-request).
+
+1. Raise an [Issue](https://github.com/GregTrevellick/Quiz.Launcher/issues)
+
+When submitting questions as an issue please include the following detail:
+
+
+#### For a proposed question to be accepted it must adhere to the following principles
+
+* Relevant
+* Decent (no swear words)
+* Accurate
  
+#### Credit
+Any proposed questions that get accepted will be rewarded with a mention in the [credits section](https://github.com/GregTrevellick/Quiz.Launcher#credits) of the [repository home page](https://github.com/GregTrevellick/Quiz.Launcher).
