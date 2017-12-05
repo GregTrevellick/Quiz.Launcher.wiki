@@ -1,4 +1,6 @@
-Why did I build this extension ?
+Q. Why did I build this extension ?
+
+A. Multiple reasons:
 
 I'm just an ordinary coder with a standard nine-to-five developer job. I'm not an MVP, a Google developer expert, or have any special qualifications.
 
@@ -10,4 +12,4 @@ peivate repos, git source control, xunit, nunit, MSTest.
 No deep or complex questions, designed for quick so as to not interrupt your day. 
 Not for certification or for job interviews, just fun.
 
-Bonus: I can learn things I couldn't learn in day job (git, nuget, restsharp, markdown, .net 4.7, chrome extensions (angular, chart.js), wpf, gulp).
+Bonus: I can learn things I couldn't learn in day job (git, nuget, restsharp, markdown, .net 4.7, chrome extensions (angular, chart.js), wpf, gulp, markdown, url shorteners, ).
