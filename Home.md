@@ -1,3 +1,10 @@
+No deep or complex questions, designed for quick so as to not interrupt your day. 
+Not for certification or for job interviews, just fun.
+
+
+
+
+
 ### Why did I build this extension ?
 
 I'm just an ordinary coder with a standard nine-to-five developer job. I'm not an MVP, a Google developer expert or anything like it. But a few years ago I felt like I was out of touch with modern software development, and through various mediums became aware of Visual Studio Extensions.
