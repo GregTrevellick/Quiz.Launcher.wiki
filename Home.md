@@ -1,12 +1,10 @@
-These quizzes are just for fun.
+These quizzes are just for fun. They are in no way official.
 
-In no way an official quiz, training or educational tool, just a bit of fun.
+They are not for certification or for job interviews, but are hopefully educational.
 
-They are not for certification or for job interviews.
+That said, some Q&As are my own but many come from third-party sources and therefore the accuracy of answers cannot be guaranteed.
 
-Enjoy them, study the code, submit questions, correct answers, but it's all just for fun.
-
-**FREE** fun - don't expect the earth.
+Enjoy, study the code, submit questions, correct answers, but remember it's all just for fun. **FREE** fun at that.
 
 _"You gets what you pays for"_
 
