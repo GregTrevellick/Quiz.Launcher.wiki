@@ -1,12 +1,13 @@
 ### Why did I build this extension ?
 
-I'm just an ordinary coder with a standard nine-to-five developer job. I'm not an MVP, a Google developer expert or anything like it. But a few years ago I felt like I was out of touch with modern software development, and through various mediums became aware of Visual Studio Extensions.
+I'm just an ordinary coder with a standard nine-to-five developer job. I'm not an MVP, a Google developer expert or anything like it. But a few years ago I felt like I was out of touch with modern software development, and through various media became aware of Visual Studio Extensions.
 
-So, I built my first one [AutoFindReplace](https://marketplace.visualstudio.com/items?itemName=GregTrevellick.AutoFindReplace) - mainly because I specifically needed it for the job I had at that time.
+So, mainly because of a specific use-case need we had at the firm I was working at, I built my first extension called [AutoFindReplace](https://marketplace.visualstudio.com/items?itemName=GregTrevellick.AutoFindReplace).
 
-Building that extension was great - I learnt so much doing it that I decided to build more, which meant I learnt even more, and the whole thing snow balled. I learnt things that I simply could never have learnt in my day job, not at any average-Joe employer at least (I'm an average-Joe don't forget).
+Building that extension was great fun - I learnt so much doing it that I decided to build more, which meant I learnt even more, and the whole thing snow balled. I learnt technology and techniques that my employer could understandably simply never offer me in my day job.
 
-So, I was learning new tech, in my own time, from the comfort of my sofa, at my own pace, and it dawned on me just how much free stuff we benefit from in software development these days - a few examples:
+So, I was now learning new tech, in my own time, from the comfort of my own sofa, at my own pace, and it dawned on me just how much free stuff we benefit from in software development these days - a few examples:
+
 * [NewtonSoft](https://www.newtonsoft.com/json) £0.00
 * [jQuery](https://jquery.com/) £0.00
 * [Channel 9](https://channel9.msdn.com/) £0.00
@@ -32,12 +33,16 @@ So, I was learning new tech, in my own time, from the comfort of my sofa, at my 
 * [url shorteners](https://goo.gl/) £0.00
 * [Nuget](https://www.nuget.org/) £0.00
 * [Asp.Net 4.7](https://www.asp.net/) £0.00
+* [Browsers](https://en.wikipedia.org/wiki/List_of_web_browsers) £0.00
 * [Chrome extensions](https://developer.chrome.com/extensions) £0.00
 * [Wpf](https://www.visualstudio.com/vs/wpf/) £0.00
 * [VS2017 Community](https://www.visualstudio.com/vs/community/) £0.00
 
-And with that in mind, and given that the I.T. industry has served me well all my life (paid the bills, kept me employed, not had to toil in the freezing cold), I wanted to give something back. 
+And with that in mind, and given that the I.T. industry has served me well all my life (always paid the bills, always kept me employed), I wanted to give something back to the community. So here we are - free extensions for Visual Studio, which are either useful in themselves or just useful code examples to other extension developers given the appropriately niche level of vsix (Visual Studio Extension) documentation there is out there.
 
-So here we are - free extensions for Visual Studio, which are either useful in themselves or just useful code examples to other extension developers given the appropriately niche level of vsix documentation out there.
+Wins:
 
-A great learning curve, the feeling of giving something back to the community, and a better CV to boot. A win all round.
+* A great learning experience
+* An on-going learning experience
+* The feeling of giving something back to the community
+* An improved CV
