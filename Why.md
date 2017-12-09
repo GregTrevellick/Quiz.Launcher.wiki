@@ -37,6 +37,7 @@ So, I was now learning new tech, in my own time, from the comfort of my own sofa
 * [Chrome extensions](https://developer.chrome.com/extensions) £0.00
 * [Wpf](https://www.visualstudio.com/vs/wpf/) £0.00
 * [VS2017 Community](https://www.visualstudio.com/vs/community/) £0.00
+* Office Online £0.00
 
 And with that in mind, and given that the I.T. industry has served me well all my life (always paid the bills, always kept me employed), I wanted to give something back to the community. So here we are - free extensions for Visual Studio, which are either useful in themselves or just useful code examples to other extension developers given the appropriately niche level of vsix (Visual Studio Extension) documentation there is out there.
 
