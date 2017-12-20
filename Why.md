@@ -1,1 +1,1 @@
-https://github.com/GregTrevellick/MiscellaneousArtefacts/wiki/Why
+[Click here](https://github.com/GregTrevellick/MiscellaneousArtefacts/wiki/Why)
