@@ -1,1 +1,1 @@
-[Click here](https://github.com/GregTrevellick/MiscellaneousArtefacts/wiki/Why)
+Click [here](https://github.com/GregTrevellick/MiscellaneousArtefacts/wiki/Why) to find out why I created this software.
